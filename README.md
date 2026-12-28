@@ -6,6 +6,32 @@ Projeto de ciência de dados para explorar o histórico de clientes de cartão d
 
 O notebook apresenta a análise exploratória, os gráficos e a comparação entre regressão logística e Random Forest. O conteúdo foi escrito em português para facilitar o estudo e a apresentação em entrevistas.
 
+## Gráficos e principais descobertas
+
+### 1. Taxa de inadimplência
+
+![Distribuição da inadimplência](graficos/01_taxa_inadimplencia.png)
+
+Na base completa, 22,12% dos registros apresentam inadimplência no mês seguinte.
+
+### 2. Histórico de atrasos
+
+![Relação entre meses de atraso e inadimplência](graficos/02_atrasos_inadimplencia.png)
+
+A taxa observada é maior nos grupos com mais meses de atraso. Essa associação não demonstra causalidade.
+
+### 3. Limite de crédito
+
+![Inadimplência por faixa de limite](graficos/03_limite_inadimplencia.png)
+
+Os grupos com limites maiores apresentam taxas menores nesta base. As faixas foram construídas por quantis e podem ter tamanhos diferentes.
+
+### 4. Comparação dos modelos
+
+![Métricas dos modelos no teste](graficos/04_comparacao_modelos.png)
+
+A Random Forest teve maior ROC-AUC, recall e F1 no teste. A regressão logística teve maior precisão com limiar de 0,5.
+
 ## Estrutura
 
 ```text
@@ -13,6 +39,8 @@ analise-risco-credito/
 ├── analise_risco_credito.ipynb
 ├── data/
 │   └── credit_card.xls
+├── graficos/
+│   └── arquivos PNG
 ├── requirements.txt
 └── README.md
 ```
